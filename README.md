@@ -20,3 +20,13 @@ Al cambiar precios, actualizar también: el `value` del evento `fbq('track', 'Le
 ## Banner de comprobante
 
 Bajo las tarjetas de cada sede hay un banner (`.comprobante-banner`, con `data-sede`) que pide enviar el comprobante por WhatsApp (`https://wa.me/56933419907`). Por defecto el mensaje es "Hola! He comprado un plan en Sede X"; al hacer clic en "Elegir Plan", `js/main.js` reescribe el link a "Hola! He comprado un plan de N Clases en Sede X" (toma el plan del `<h3>` de la tarjeta). El plan elegido se guarda en `localStorage` por sede (`planElegido:<sede>`), así el link lo sigue incluyendo si se recarga la página o se vuelve desde Webpay en la misma pestaña. Texto del banner en 1.25rem y negrita.
+
+## Sección "Reserva en la App" (BoxMagic)
+
+Sección `#app` debajo de Contáctanos, con enlace en el menú principal ("Reserva en la App", último ítem a la derecha). Contiene, en horizontal:
+
+- App Store: https://apps.apple.com/cl/app/members-boxmagic/id6479632550
+- Google Play: https://play.google.com/store/apps/details?id=app.boxmagic.members
+- Botón "Accede en tu navegador": https://members.boxmagic.app
+
+Debajo va el logo de BoxMagic Members. Los badges y el logo se descargaron de https://cualesmi.boxmagic.app/members y están en `src/assets/img/boxmagic/`. Estilos en `.app-section` / `.app-links` al final de `src/css/style.css`.
