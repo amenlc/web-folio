@@ -479,9 +479,85 @@ footer {
   align-items: center;
 }
 
-.app-logo {
-  display: block;
-  margin: 2.5rem auto 0;
-  max-width: 180px;
-  height: auto;
+
+/* Planes en actualización (capa blur) */
+.wip-wrapper {
+  position: relative;
+}
+
+.wip-wrapper > .row,
+.wip-wrapper > .comprobante-banner {
+  filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.wip-blur {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.wip-message {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(4px);
+  border: 1px solid var(--primary-light);
+  border-radius: 20px;
+  padding: 2rem 2.5rem;
+  max-width: 480px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.wip-message i {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 0.75rem;
+}
+
+.wip-message h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.wip-message p {
+  margin-bottom: 1.25rem;
+}
+
+/* Pill "Reserva en la App" en el menú */
+.navbar-custom .nav-link.nav-pill {
+  background: var(--primary-gradient);
+  color: #fff !important;
+  border-radius: 50px;
+  padding: 0.45rem 1.2rem !important;
+  margin-left: 0.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-custom .nav-link.nav-pill:hover,
+.navbar-custom .nav-link.nav-pill.active {
+  color: #fff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 991.98px) {
+  .navbar-custom .nav-link.nav-pill {
+    display: inline-block;
+    margin: 0.5rem 0 0;
+  }
+}
+
+/* Badges: tamaño fijo (el SVG de Google Play no trae width/height y en iOS se estiraba) */
+.app-badge img[src*="app-store"] { width: 160px; height: 54px; }
+.app-badge img[src*="google-play"] { width: 182px; height: 54px; }
+
+/* Mostrar solo la tienda del dispositivo (clase en <html> desde main.js) */
+html.is-ios .app-badge-android,
+html.is-android .app-badge-ios {
+  display: none;
 }

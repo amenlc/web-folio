@@ -122,3 +122,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+// Plataforma: en iPhone/iPad solo App Store, en Android solo Google Play
+(function () {
+    const ua = navigator.userAgent || '';
+    const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/i.test(ua);
+    if (isIOS) document.documentElement.classList.add('is-ios');
+    else if (isAndroid) document.documentElement.classList.add('is-android');
+})();
