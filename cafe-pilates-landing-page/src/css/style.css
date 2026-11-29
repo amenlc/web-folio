@@ -431,25 +431,6 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
-/* Banner comprobante bajo los planes */
-.comprobante-banner {
-  display: table;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--primary-color);
-  border: 1.5px solid var(--primary-color);
-  border-radius: 8px;
-  padding: 0.8rem 1.4rem;
-  font-size: 1.25rem;
-  font-weight: 700;
-}
-
-.comprobante-banner a {
-  color: inherit;
-  font-weight: 700;
-  text-decoration: underline;
-}
-
 /* App de reservas (BoxMagic) */
 .app-section {
   background-color: var(--secondary-color);
@@ -479,54 +460,6 @@ footer {
   align-items: center;
 }
 
-
-/* Planes en actualización (capa blur) */
-.wip-wrapper {
-  position: relative;
-}
-
-.wip-wrapper > .row,
-.wip-wrapper > .comprobante-banner {
-  filter: blur(6px);
-  pointer-events: none;
-  user-select: none;
-}
-
-.wip-blur {
-  position: absolute;
-  inset: 0;
-  z-index: 5;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-}
-
-.wip-message {
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(4px);
-  border: 1px solid var(--primary-light);
-  border-radius: 20px;
-  padding: 2rem 2.5rem;
-  max-width: 480px;
-  text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-}
-
-.wip-message i {
-  font-size: 2rem;
-  color: var(--primary-color);
-  margin-bottom: 0.75rem;
-}
-
-.wip-message h3 {
-  color: var(--primary-color);
-  margin-bottom: 0.5rem;
-}
-
-.wip-message p {
-  margin-bottom: 1.25rem;
-}
 
 /* Pill "Reserva en la App" en el menú */
 .navbar-custom .nav-link.nav-pill {
