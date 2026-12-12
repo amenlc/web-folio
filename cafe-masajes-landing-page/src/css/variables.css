@@ -1,0 +1,20 @@
+/* Variables Café&Masajes — según Manual de Identidad (ed. 1, dic 2026) */
+:root {
+  --cafe-oscuro: #574843;   /* títulos, texto, logo sobre claro */
+  --marron: #8B7869;        /* fondo logo, líneas, detalles */
+  --salvia: #B7C2B0;        /* color propio: paneles, frases, arcos */
+  --arena: #DCC9BA;         /* bordes suaves */
+  --dorado: #E8C547;        /* acento único, nunca como texto */
+  --crema: #F5EDE4;         /* fondo principal */
+  --lino: #EDE0D4;          /* fondo alternativo */
+  --beige: #AC9585;         /* líneas finas */
+  --texto: #6B5A53;         /* párrafos */
+  --blanco: #FFFFFF;
+
+  --font-titulo: 'Josefin Sans', sans-serif;
+  --font-texto: 'Cormorant Garamond', serif;
+  --font-firma: 'Allura', cursive;
+
+  --transition-speed: 0.3s;
+  --bs-body-font-family: var(--font-texto);
+}
